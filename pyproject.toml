@@ -1,0 +1,44 @@
+[project]
+name = "synthgis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tony Dunsworth", email = "tony.dunsworth@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "cartopy>=0.26.0",
+    "esda>=2.10.0",
+    "geopandas>=1.2.0",
+    "h3>=4.5.1",
+    "h5netcdf>=1.8.3",
+    "matplotlib>=3.11.2",
+    "momepy>=1.0.0",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "osmnx>=2.2.0",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "pydantic-yaml>=1.7.0",
+    "pyproj>=3.8.0",
+    "rasterio>=1.5.2",
+    "rasterstats>=0.21.0",
+    "rioxarray>=0.23.0",
+    "ruff>=0.17.6",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "spreg>=1.9.2",
+    "statsmodels>=0.15.0",
+    "ty>=1.0.0",
+    "xarray>=2026.9.0",
+    "xgboost>=3.4.1",
+]
+
+[project.scripts]
+synthgis = "synthgis:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
